@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 440" width="830" height="440" role="img" aria-labelledby="jc-title jc-desc">
+  <title id="jc-title">jointedcoin boot sequence</title>
+  <desc id="jc-desc">Animated terminal boot log in a konsole-style window, ending on a zsh prompt bar.</desc>
+  <defs>
+    <pattern id="dots-d" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#161b30" />
+    </pattern>
+  </defs>
+  <style>
+    <![CDATA[
+      .term {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+      }
+      .bg { fill: #0b0e1a; }
+      .grid { fill: url(#dots-d); }
+      .titlebar { fill: #11162b; }
+      .titletext { fill: #6b7394; font-size: 12px; }
+      .chrome-icon { stroke: #6b7394; stroke-width: 1.4; fill: none; }
+
+      .row-line { fill: #0b0e1a; animation: reveal-line 0.35s ease-out forwards; }
+      .row-dim  { fill: #0b0e1a; animation: reveal-dim 0.35s ease-out forwards; }
+      .row-ok   { fill: #0b0e1a; animation: reveal-ok 0.35s ease-out forwards; }
+      @keyframes reveal-line { to { fill: #c7ccdc; } }
+      @keyframes reveal-dim  { to { fill: #4b5370; } }
+      @keyframes reveal-ok   { to { fill: #35d0a0; } }
+
+      .seg1-bg   { fill: #0b0e1a; animation: to-seg1-bg 0.35s ease-out 4.68s forwards; }
+      .seg1-text { fill: #0b0e1a; animation: to-seg1-text 0.35s ease-out 4.68s forwards; }
+      .seg2-bg   { fill: #0b0e1a; animation: to-seg2-bg 0.35s ease-out 4.68s forwards; }
+      .seg2-text { fill: #0b0e1a; animation: to-seg2-text 0.35s ease-out 4.68s forwards; }
+      .seg3-bg   { fill: #0b0e1a; animation: to-seg3-bg 0.35s ease-out 4.68s forwards; }
+      .seg3-text { fill: #0b0e1a; animation: to-seg3-text 0.35s ease-out 4.68s forwards; }
+      .bar-time  { fill: #0b0e1a; animation: to-bar-time 0.35s ease-out 4.68s forwards; }
+      @keyframes to-seg1-bg   { to { fill: #35d0a0; } }
+      @keyframes to-seg1-text { to { fill: #05261d; } }
+      @keyframes to-seg2-bg   { to { fill: #2b6cf6; } }
+      @keyframes to-seg2-text { to { fill: #eef3ff; } }
+      @keyframes to-seg3-bg   { to { fill: #6c5ce7; } }
+      @keyframes to-seg3-text { to { fill: #f1eeff; } }
+      @keyframes to-bar-time  { to { fill: #4b5370; } }
+
+      .cursor {
+        fill: transparent;
+        animation: blink 1s steps(1) infinite;
+        animation-delay: 5.03s;
+      }
+      @keyframes blink {
+        0%, 49% { fill: #35d0a0; }
+        50%, 100% { fill: transparent; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .row-line, .row-dim, .row-ok,
+        .seg1-bg, .seg1-text, .seg2-bg, .seg2-text, .seg3-bg, .seg3-text, .bar-time { animation: none; }
+        .row-line { fill: #c7ccdc; }
+        .row-dim  { fill: #4b5370; }
+        .row-ok   { fill: #35d0a0; }
+        .seg1-bg   { fill: #35d0a0; }
+        .seg1-text { fill: #05261d; }
+        .seg2-bg   { fill: #2b6cf6; }
+        .seg2-text { fill: #eef3ff; }
+        .seg3-bg   { fill: #6c5ce7; }
+        .seg3-text { fill: #f1eeff; }
+        .bar-time  { fill: #4b5370; }
+        .cursor {
+          animation: blink 1s steps(1) infinite;
+          animation-delay: 0s;
+        }
+      }
+    ]]>
+  </style>
+
+  <rect class="bg" x="0" y="0" width="830" height="440" />
+  <rect class="grid" x="0" y="32" width="830" height="408" />
+
+  <rect class="titlebar" x="0" y="0" width="830" height="32" />
+  <text class="titletext term" x="415" y="20" text-anchor="middle">jointedcoin : zsh</text>
+  <g class="chrome-icon">
+    <rect x="778" y="11" width="10" height="10" rx="1.5" />
+    <path d="M798 11 v10 M793 16 h10" />
+    <path d="M810 11 l10 10 M820 11 l-10 10" />
+  </g>
+
+  <g class="term">
+    <text class="row-dim"  x="16" y="56"  style="animation-delay:0.00s">[    0.000000] Linux version 6.1.0-jc (build@jointed) #1 SMP PREEMPT</text>
+    <text class="row-dim"  x="16" y="74"  style="animation-delay:0.26s">[    0.012481] Command line: BOOT_IMAGE=/vmlinuz root=/dev/sda1 ro quiet</text>
+    <text class="row-dim"  x="16" y="92"  style="animation-delay:0.52s">[    0.049117] EXT4-fs (sda1): mounted filesystem with ordered data mode</text>
+
+    <text class="row-line" x="16" y="128" style="animation-delay:1.04s">fsck from util-linux 2.39.1</text>
+    <text class="row-line" x="16" y="146" style="animation-delay:1.30s">/dev/sda1: recovering journal</text>
+    <text class="row-line" x="16" y="164" style="animation-delay:1.56s">/dev/sda1: clean, 234819/609600 files, 1823004/2438400 blocks</text>
+    <text class="row-line" x="16" y="182" style="animation-delay:1.82s">/dev/sda1: Last mounted: /mnt/crispy-octo-fiesta</text>
+
+    <text class="row-ok"   x="16" y="218" style="animation-delay:2.34s">[  OK  ] Reached target Local File Systems.</text>
+    <text class="row-ok"   x="16" y="236" style="animation-delay:2.60s">[  OK  ] Started Network Manager.</text>
+    <text class="row-ok"   x="16" y="254" style="animation-delay:2.86s">[  OK  ] Started OpenSSH Daemon.</text>
+
+    <text class="row-line" x="16" y="290" style="animation-delay:3.38s">jointedcoin login: root (automatic login)</text>
+    <text class="row-dim"  x="16" y="308" style="animation-delay:3.64s">Last login: Sun Jan 11 00:12:47 2026 from 10.0.0.1</text>
+
+    <text class="row-dim"  x="16" y="344" style="animation-delay:4.16s">  System load:  0.08  0.03  0.01    Usage of /: 34.1% of 19.85GB</text>
+  </g>
+
+  <g class="term">
+    <rect class="seg1-bg" x="16" y="372" width="128" height="26" rx="5" />
+    <text class="seg1-text" x="27" y="389">^ jointedcoin</text>
+
+    <rect class="seg2-bg" x="152" y="372" width="128" height="26" rx="5" />
+    <text class="seg2-text" x="163" y="389">~/jointedcoin</text>
+
+    <rect class="seg3-bg" x="288" y="372" width="60" height="26" rx="5" />
+    <text class="seg3-text" x="299" y="389">main</text>
+
+    <text class="bar-time" x="814" y="389" text-anchor="end">00:12</text>
+  </g>
+
+  <text class="term cursor" x="16" y="424">&#9608;</text>
+</svg>
