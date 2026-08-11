@@ -5,4 +5,4 @@
 </picture>
 
 CTF, mostly pwn and crypto, some web when it's rude enough to be interesting.
-Pinned repos below say more than this paragraph will.
+Pinned repos (will be) below (and will) say more than this paragraph will.
