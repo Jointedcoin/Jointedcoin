@@ -11,6 +11,7 @@
       .term {
         font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
         font-size: 13px;
+        white-space: pre;
       }
       .bg { fill: #0b0e1a; }
       .grid { fill: url(#dots-d); }
